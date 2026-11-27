@@ -32,3 +32,11 @@ print(DIFERENCA)
 df = pd.read_excel('base_invest.xlsx')   # Le a planilha Excel da pasta
 
 print=(df.head())                        # Exibe as 5 primeiras linhas 
+
+df_Transacoes = pd.read_excel('base_invest.xlsx', sheet_name='Transacoes')
+
+df_Ativo = pd.read_excel('base_invest.xlsx', sheet_name='Ativo')
+
+print(df_Transacoes.head())
+print(df_Ativo.head())
+
